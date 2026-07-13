@@ -1,4 +1,4 @@
-# #  Music Genre Classification with Data Preprocessing
+# Music Genre Classification with Data Preprocessing
 
 This project demonstrates a complete Machine Learning workflow using a Spotify songs dataset, covering data preprocessing, normalization, train-test splitting, classification, and model evaluation.
 
